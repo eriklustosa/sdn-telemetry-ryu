@@ -1,0 +1,5 @@
+# Scripts executados dentro do container Linux: sempre LF, mesmo clonando no Windows.
+*.sh text eol=lf
+*.mn text eol=lf
+*.py text eol=lf
+Dockerfile text eol=lf

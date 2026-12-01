@@ -1,0 +1,8 @@
+# Controlador (instale antes: pip install "setuptools==67.6.1" wheel)
+ryu==4.34
+eventlet==0.30.2
+dnspython==1.16.0   # dnspython >= 0.30.2 exige dnspython < 2.0
+
+# Graficos (plot_resultados.py)
+pandas
+matplotlib
