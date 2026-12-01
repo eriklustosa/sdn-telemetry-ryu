@@ -1,0 +1,22 @@
+# Ambiente SDN (Ryu + Mininet + OVS) em um unico container.
+#
+#   docker compose up -d --build     # constroi e deixa o container rodando
+#   docker compose exec sdn bash     # abre um terminal (repita para varios)
+#   docker compose down              # desliga
+services:
+  sdn:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: traffic-monitor-sdn
+    container_name: traffic-monitor-sdn
+    privileged: true            # Mininet cria namespaces, veth e regras tc
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]
+    volumes:
+      - .:/projeto              # codigo e resultados compartilhados com o host
+      # Host Linux nativo: descomente para usar o datapath do kernel (mais rapido)
+      # - /lib/modules:/lib/modules:ro
+    ports:
+      - "8080:8080"             # API REST do monitor: http://localhost:8080/monitor/ports
