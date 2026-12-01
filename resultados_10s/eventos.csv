@@ -1,0 +1,13 @@
+timestamp,evento,fase
+1795970129.781,inicio,experimento
+1795970129.905,inicio,baseline
+1795970139.791,fim,baseline
+1795970139.792,inicio,icmp
+1795970159.798,fim,icmp
+1795970159.8,inicio,tcp
+1795970174.786,inicio,udp
+1795970190.794,fim,tcp
+1795970205.793,fim,udp
+1795970205.794,inicio,cooldown
+1795970215.792,fim,cooldown
+1795970215.793,fim,experimento
